@@ -1,3 +1,6 @@
+[B]4.6.1[/B]
+- fix RaiSport section
+
 [B]4.6.0[/B]
 - new news section (from raiplay home page)
 
