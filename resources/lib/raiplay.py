@@ -92,7 +92,7 @@ class RaiPlay:
         try:        
             data = json.loads(utils.checkStr(urllib2.urlopen(self.RaiSportCategoriesUrl).read()))
         except :
-            data = ''
+            data = {}
 
         RaiSportKeys=[]
         
